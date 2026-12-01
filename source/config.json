@@ -1,0 +1,35 @@
+{
+  "title": "Spiral Hill Mountain 32x32",
+  "eyebrow": "21351 Spiral Hill \u00b7 winter mountain module",
+  "intro": "731 pieces plus 83 loose glints. Step 1 is the 32x32 base and step 2 the four 2x2x10 girder pillars. Steps 3-18 build the mountain one brick layer at a time, with the snow, ice and slopes that sit on each layer. Steps 19-22 clip the rock slabs onto the side studs (left, front, back, right). Step 23 is the loose glints: just drop them on, they are not attached. Hidden core pieces are lime: use any spare colour. The 21351 Spiral Hill set piece sits on the flat 16x5 summit.",
+  "storage_prefix": "nbc-hill32",
+  "sections": [
+    {
+      "id": "a",
+      "name": "Spiral Hill Mountain",
+      "model": "nbc_hill_v8_steps.ldr"
+    }
+  ],
+  "ldraw_library": "/path/to/ldraw",
+  "leocad": "leocad",
+  "parts_panel": true,
+  "build_in_3d": true,
+  "max_per_substep": 14,
+  "order": "file",
+  "camera": {
+    "azimuth": 35,
+    "elevation": 33,
+    "fov": 30,
+    "px_per_stud": "auto",
+    "max_render_px": 3000
+  },
+  "frame": [
+    900,
+    620
+  ],
+  "background": "#D5C7AC",
+  "pale": "#C9CFDA",
+  "jpeg_quality": 74,
+  "output": "..",
+  "work": "../../build_work"
+}
