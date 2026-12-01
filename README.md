@@ -2,12 +2,12 @@
 
 Interactive, iPad-friendly building instructions for the **Spiral Hill Mountain**: a 48 wide x 32 deep snowy mountain
 module for the Nightmare Before Christmas scene (a 16x32 and a 32x32 baseplate side by side), with ice veins,
-rock slabs, a snowy spur down to the fountain, snow banks on both sides and a flat 16x5 summit, dead centre, that
-the 21351 Spiral Hill set piece sits on. 1,319 pieces plus 77 loose glints, in 23 steps (109 sub-steps).
+rock slabs, shoulders running out to both edges, a snowy spur down to the fountain and a flat 16x5 summit, dead
+centre, that the 21351 Spiral Hill set piece sits on. 1,347 pieces plus 74 loose glints, in 23 steps (113 sub-steps).
 
 **Open the instructions:** https://thron21.github.io/nbc-hill32-instructions/
 
-* Step 1: the two baseplates · 2: the four 2x2x10 girder pillars · 3-18: the mountain (summit, spur, side banks), one brick layer per step, with the
+* Step 1: the two baseplates · 2: the four 2x2x10 girder pillars · 3-18: the mountain (summit, shoulders, spur), one brick layer per step, with the
   snow, ice and slopes that sit on that layer · 19-22: rock slabs clipped onto the side studs (left, front, right, back)
   · 23: loose glints
 * Tick each piece as you place it. The next piece glows yellow in the picture.
